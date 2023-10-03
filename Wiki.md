@@ -10,7 +10,7 @@ https://miro.com/app/board/uXjVNfKcbnE=/
 ## バリデーション設計
 https://miro.com/app/board/uXjVNfKcbnE=/
 
-＃＃　モデリング
+##　モデリング
 https://miro.com/app/board/uXjVNfKcbnE=/
 
 
